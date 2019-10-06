@@ -15,10 +15,11 @@ When the PIR raises the alarm, 2 connectors open up. I've chosen to power one pi
 The PIR
 ![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_outside.jpg)
 ![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_inside.jpg)
+Here we can see the pull-down resistor
 ![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_connection.jpg)
-The PIR requires 12VDC and the ESPf hence the small DC-DC converter
+The PIR requires 12VDC and the ESP 5VDc hence the small DC-DC converter
 ![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/12V_DC_5V.jpg)
-##Mounted
+## Mounted
 ![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_and_ESP8266.jpg)
 ## Testing with MQTT subscription via ssh to my rpi2b
 ![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/MQTT_subscription.png)
