@@ -13,18 +13,17 @@ Standard Normally Closed (NC) PIR.
 When the PIR raises the alarm, 2 connectors open up. I've chosen to power one pin with 3.3v and the other has a 1kOhm pull down resistor. So, when the contacts open, the signal to the ESP will be 0.
 ## Construction
 The PIR
-![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_and_ESP8266.jpg)
-https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_outside.jpg
-https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_inside.jpg
-https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_connection.jpg
+![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_outside.jpg)
+![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_inside.jpg)
+![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_connection.jpg)
 The PIR requires 12VDC and the ESPf hence the small DC-DC converter
-https://github.com/ruimmpires/ESP8266_PIR/blob/master/12V_DC_5V.jpg
+![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/12V_DC_5V.jpg)
 ##Mounted
-https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_and_ESP8266.jpg
+![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/PIR_and_ESP8266.jpg)
 ## Testing with MQTT subscription via ssh to my rpi2b
-https://github.com/ruimmpires/ESP8266_PIR/blob/master/MQTT_subscription.png
+![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/MQTT_subscription.png)
 ## Testing with MQTTdash in my android phone
-https://github.com/ruimmpires/ESP8266_PIR/blob/master/MQTTDash.png
+![](https://github.com/ruimmpires/ESP8266_PIR/blob/master/MQTTDash.png)
 
 
 # Code
